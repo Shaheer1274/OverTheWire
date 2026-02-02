@@ -1,0 +1,119 @@
+OverTheWire – Bandit (Levels 0–3)
+Level 0 - Level 1
+Goal
+
+Log in to the Bandit server and find the password for the next level.
+
+Hints
+
+Use SSH to connect to the remote server.
+
+The password is stored in a file in the home directory.
+
+Basic file reading is enough.
+
+Solution
+
+Log in using the given credentials.
+
+List the files in the home directory.
+
+Read the file named readme.
+
+The file contains the password for the next level.
+
+Password for Level 1
+
+[password removed]
+
+Understanding
+
+This level teaches:
+
+How to access a remote system
+
+How to list and read files
+
+That sensitive data can be stored in plain text
+
+It shows the importance of basic system exploration.
+
+Level 1 → Level 2
+Goal
+
+Read the password from a file named -.
+
+Hints
+
+- is usually treated as standard input.
+
+Commands may not recognize it as a file.
+
+You must explicitly tell the system it is a filename.
+
+Solution
+
+Access the file by clearly identifying it as a file, for example:
+
+Using a relative path (./)
+
+Ending option parsing
+
+Redirecting input
+
+Any correct method displays the file content.
+
+Password for Level 2
+
+[password removed]
+
+Understanding
+
+This level teaches:
+
+How commands interpret special characters
+
+Why unusual filenames can cause problems
+
+The need to understand tool behavior
+
+It introduces edge cases common in security tasks.
+
+Level 2 → Level 3
+Goal
+
+Find the password stored in a file that contains spaces in its name.
+
+Hints
+
+Spaces split command input.
+
+The full filename must be handled correctly.
+
+Quoting or escaping is required.
+
+Solution
+
+Read the file by correctly referencing its full name:
+
+Use quotation marks
+
+Escape spaces
+
+Or rely on tab completion
+
+This reveals the password for the next level.
+
+Password for Level 3
+
+[password removed]
+
+Understanding
+
+This level teaches:
+
+Filenames can include spaces
+
+Incorrect input handling leads to errors
+
+Attention to detail is critical in security work
