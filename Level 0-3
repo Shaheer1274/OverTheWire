@@ -97,11 +97,7 @@ Solution
 
 Read the file by correctly referencing its full name:
 
-Use quotation marks
-
-Escape spaces
-
-Or rely on tab completion
+Use [-- "--spaces in the filename--"] as this is one of the ways to tackle space chars in the name of any files 
 
 This reveals the password for the next level.
 
