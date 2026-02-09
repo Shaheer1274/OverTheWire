@@ -1,0 +1,9 @@
+So um the file is given on the forefront i.e data.txt
+but when u run cat command on it , we c that there are more than a million(ig) things in it
+but we are told that the specific password is with a "millionth" word
+so using the grep command is great now. It looks for a specific word in the file,
+I used the grep command with the pipe | keyword like
+cat data.txt | grep "millionth" 
+here the cat looks in the data file and pipes all the results to the grep command and grep looks for the aforementioned word and thus gives us its findings
+the password is:
+[password removed]
