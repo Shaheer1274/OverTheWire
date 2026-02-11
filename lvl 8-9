@@ -9,5 +9,7 @@ So run the sort command, it sorts all the stuff alphabetically so we get adjacen
 now the painting looks like
 cat data.txt | sort | uniq -u
 this is called piping, sending output of a program to another program,always start broad w data and get narrower(tip)
+Password:
+[password removed]
 
 Also will yap abt stdin, stdout and stderr tmrw along with < << > and |
