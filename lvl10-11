@@ -1,0 +1,13 @@
+Just read abt base64, it is fun now, learning hw we made so cool stuff
+So our password is in a data.txt
+We are told that it is encoded in base64
+use 
+base64 -d data.txt and we get
+[password removed]
+
+Base64 is a binary to text encoding, i.e its 4 chars store one text char and one char out of the four is of 6 bits
+It was made to transfer binary data over different channels that only support text, damn blud
+Was used to send emails once
+
+oh and -d is decode and without it
+base64 command will encode stuff,hopefully binary to text
