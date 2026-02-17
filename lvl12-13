@@ -1,0 +1,9 @@
+It was very fancy indeed, kept going down the rabbit hole again and again
+learned about bzip2, bunzip2, gzip, gunzip, gzip -d -S .out, tar xf , scp -P 2220.
+
+1. scp(ssh secure copy) run on the locla machine as 
+scp -P 2220 bandit12.bandit.labs.overthewire.org:/home/bandit12/data.txt /home/Documents
+
+2.gzip -d -S .txt data.txt
+
+rest tmrw
