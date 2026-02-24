@@ -6,4 +6,25 @@ scp -P 2220 bandit12.bandit.labs.overthewire.org:/home/bandit12/data.txt /home/D
 
 2.gzip -d -S .txt data.txt
 
-rest tmrw
+files can be compressed in different ways. There's POSIX tar, tar= Tape Archive
+then there are bzip2 files
+then gzip files
+
+We got a lot of compressed files to deal w
+
+also a useful command was file. It is used to tell us which type of a file we are dealing with
+
+now gzip and gunzip, gzip is for compressing files to zip and with -d can be used to decompress as well,
+whereas gunzip decompresses files only
+as gzip -d -S .txt file.txt or gunzip file.txt
+
+there we've tar. It is used to archive and extract directories and files. To extract sumth from a file we must use xf
+as tar xf file.txt
+
+then there are bzip2 and bunzip2 files, both also compress and extract files but to bzip2 format
+as bzip -d file.bz
+
+must read more on all these
+
+Also Password for level 13:
+[password removed]
