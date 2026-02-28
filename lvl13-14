@@ -6,7 +6,7 @@ the user thing,(only readable by user) was something new, these guys at over the
 
 kher logged in this level just by the rsa key i was given
 1. Saved it on the local host
-2. Changed its permission(chmod600 i.e only owner(i) can read and write , 6 permissions)) (VERY IMPORTANT)
+2. Changed its permission(chmod600 ~/Documents/passforOTW/rsa_key i.e only owner(i) can read and write , 6 permissions)) (VERY IMPORTANT)
 3. Had to specify the path to the key with the command
 so
 4. ssh -i ~/Documents/passforOTW/rsa_key bandit14@bandit.labs.overthewire.org
