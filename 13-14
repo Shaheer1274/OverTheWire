@@ -1,0 +1,20 @@
+Bro I had to go into so much of a mess, you can say a rabbit hole of a sort
+So usually we log into our files with passwords but this time a key was given, I was forcing a direct copy from the 
+server to copy the file to my device but found out that only the user(bandit 14) could read it, so had to log into the next level by using a private ssh key
+ssh uses 2 keys,priv and pub, when data is sent from one side to another, it is in a puzzle form and yk the rest, now
+the user thing,(only readable by user) was something new, these guys at over the wire are douche bags i must say
+
+kher logged in this level just by the rsa key i was given
+1. Saved it on the local host
+2. Changed its permission(chmod600 i.e only owner(i) can read and write , 6 permissions)) (VERY IMPORTANT)
+3. Had to specify the path to the key with the command
+so
+4. ssh -i ~/Documents/passforOTW/rsa_key bandit14@bandit.labs.overthewire.org
+
+Logged in now.
+
+looked around by ls -a but found not the specified path
+
+used cat on the specified path and viola:
+Password for level 15:
+[password removed]
