@@ -1,0 +1,22 @@
+So we were told to submit the password of the previous level to the localhost on port 30000
+
+found local host was my own machine, so i ran it in my terminal nc localhost 30000 but the connection was refused,
+then i found out i had to setup a server first
+so nc -l -p 30000 (-l is listen here, nc is netcat)
+
+so now used the command nc localhost 30000, connected successsfully
+put in whatever and it was printed on the other terminal as is, put in the password, it is printed on the other side as same
+
+used it on [password removed] but that didnt work.
+
+So had to retrace my steps
+sumth abt netcat, it establishes connections based on tcp and udp (protocols) and send raw data from one side to another
+
+telnet is an older program used for sending data by tcp
+nmap is network mapper and looks for open ports and other networking scanning tings
+
+
+Well, on just intuition, decided to run nc localhost 30000 on the bandit level 14 server and
+it connected to something, gave it the password and it responded back with the password of the next level
+Password for lvl 15:
+[password removed]
