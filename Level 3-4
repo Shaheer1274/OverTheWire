@@ -1,7 +1,0 @@
-You've a file in the inhere directory after logging in
-It is hidden and will show up by using ls -a command which shows hidden stuff
-a file apppears w the name ...Hidden-From-You
-As it starts w a . so it may be taken as a flag by the command line and to prevent this 
-We must use cat ./...Hidden-From-You to read it
-A password appears i.e
-[password removed] 

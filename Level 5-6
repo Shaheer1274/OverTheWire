@@ -1,8 +1,0 @@
-Login and look into the inhere directory
-we're told the password for the next level is gonna be in a file
-that is non executable(! -executable), human readable( -type f) and 1033bytes( -size 1033c)
-
-so um find is used with
-find . -type f -size 1033c ! -executable
-You get the file with the password
-[password removed]
